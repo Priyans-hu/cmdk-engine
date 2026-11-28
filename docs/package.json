@@ -19,8 +19,8 @@
     "@types/node": "^22.20",
     "@types/react": "^19.3",
     "@types/react-dom": "^19.3",
-    "autoprefixer": "^10.6.1",
-    "postcss": "^8.5.29",
+    "autoprefixer": "^10.7.0",
+    "postcss": "^8.5.33",
     "tailwindcss": "3",
     "typescript": "^5.7"
   }
